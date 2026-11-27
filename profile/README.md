@@ -11,8 +11,7 @@ Live web search, real-time news and long-term memory for AI agents, from our own
   <a href="https://nestdaddy.com/serp-api">Search &amp; News API</a> ·
   <a href="https://nestdaddy.com/mcp">MCP server</a> ·
   <a href="https://nestdaddy.com/memory">Memory</a> ·
-  <a href="https://nestdaddy.com/apis">Docs</a> ·
-  <a href="https://x.com/nestdaddy_api">X</a>
+  <a href="https://nestdaddy.com/apis">Docs</a>
 </p>
 
 ---
