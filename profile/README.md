@@ -20,6 +20,7 @@ Live web search, real-time news and long-term memory for AI agents, from our own
 
 | Project | What it does |
 |---|---|
+| [n8n-nodes-nestdaddy](https://github.com/nestdaddy-ai/n8n-nodes-nestdaddy) | n8n node: live web search, news search and page text for workflows and AI Agent nodes. |
 | [memorypass](https://github.com/nestdaddy-ai/memorypass) | Take your AI memory with you: import your ChatGPT, Claude and Gemini history, keep it local, and let any MCP app know you. `pipx install memorypass`. |
 | [mcp-tripwire](https://github.com/nestdaddy-ai/mcp-tripwire) | Know when an MCP server silently changes the tools your AI agent trusts. `pip install mcp-tripwire`, runs locally and in CI. |
 | [ollama-web-search](https://github.com/nestdaddy-ai/ollama-web-search) | Give a local LLM live web search, news search and page reading. |
